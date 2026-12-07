@@ -1,9 +1,12 @@
 # M900SFF-Hackintosh-OpenCore
-Please using your own SMBios
-Private Build with Supported OpenCore Simplify with OpenCore v1.0.9
-Hardware using PCie SSD NVMe so update yourself if you're using 2,5 Inch
-I'm using DisplayPort Converter to HDMI Monitor, if you face blackscreen patch it by yourself
-Tested on macOS Tahoe 26.7.3
+Please using your own SMBios and generate it with iMac18,1.
+This OC Config are using Kabylake iGPU Fake. Please tell me if you find a better spoof or just using default ones.
+
+Private Build with Supported OpenCore Simplify with OpenCore v1.0.9.
+Hardware using PCie SSD NVMe so update yourself if you're using 2,5 Inch.
+I'm using DisplayPort Converter to HDMI Monitor, if you face blackscreen patch it by yourself.
+
+Tested on macOS Tahoe 26.7.3.
 
 Additional hardware (update your kext):
 1. PCIe NVMe SSD 512GB
